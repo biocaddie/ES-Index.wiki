@@ -5,13 +5,12 @@ A search request can be executed using a simple URL construct:
 
 This URL can be decomposed into the following elements:  
 <ul>
-<li>**bioCADDIE Elasticsearch URL:** https://data.biocaddie.org</li>
+<li><b>bioCADDIE Elasticsearch URL:</b> https://data.biocaddie.org</li>
 <dt> Test </dt>  
-<li>**Path to index:** /biocaddie/pdb</li>
+<li><b>Path to index:</b> /biocaddie/pdb</li>
 <dt>The path defines the index or indices to search.</dt> 
-<li>**Command:** _search?</li>
+<li><b>Command:</b> _search?</li>
 <dt>Execute a search on the Elasticsearch endpoint.</dt>
-<li>**Query Request:** q="Thermotoga maritima"
+<li><b>Query Request:</b> q="Thermotoga maritima"
 <dt>This example searches for any record that contains "Thermotoga maritima" anywhere within the data record.
 </ul>
-
