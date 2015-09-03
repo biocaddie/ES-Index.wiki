@@ -1,0 +1,1 @@
+![bioCADDIE Logo](https://biocaddie.org/sites/default/files/biocaddie-logo.png)bioCADDIE is supported by the National Institutes of Health through the NIH Big Data to Knowledge, Grant 1U24AI117966-01.
