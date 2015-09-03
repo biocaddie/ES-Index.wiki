@@ -3,6 +3,15 @@
 The bioCADDIE DDI is developing metadata models for the data and content being indexed.  These metadata models are being incorporated within the structure of the Elasticsearch documents being indexed.  The example below is from the [PDB dataset 1K0S](https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:1K0S)
 
 ## Citation Model Section
+Inspecting the JSON document returned for the search above one can identify a number of sections within the returned **_source** data:
+* **dataItem** - information about the data record itself
+* **citation** - information about the primary citation(s) for the data record
+* **identifiers** - the identifiers related to the data record
+* **materialEntity** - information about material entities associated with the data record
+* **organism** - information about organism associated with the data record
+* **dataResource** - information about the data repository that houses this data record
+
+The json representation of citation information is as follows:
 
 "citation":  
 &nbsp;&nbsp;&nbsp;&nbsp;{  
@@ -26,3 +35,9 @@ The bioCADDIE DDI is developing metadata models for the data and content being i
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"title" : "The solution structure and interactions of CheW from Thermotoga maritima.",  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"year" : "2002"  
 }  
+
+## Searching for specific citation information
+In order to search specifically within the metadata model one needs to construct a search that targets the specific element to be searched.  
+
+* Title search: [Thermotoga maritima](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima")
+* PMID search: [pmid:11799399](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399")
