@@ -5,7 +5,7 @@ A search request can be executed using a simple URL construct:
 
 This URL can be decomposed into the following elements:  
 <ul>
-<dl> **bioCADDIE Elasticsearch URL:** https://data.biocaddie.org</dl>
+<li> **bioCADDIE Elasticsearch URL:** https://data.biocaddie.org</dl>
 <dt> Test </dt>  
 2. **Path to index:** /biocaddie/pdb  
 </ul>
