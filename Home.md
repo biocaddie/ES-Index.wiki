@@ -4,7 +4,7 @@ This Wiki will provide information on accessing the current bioCADDIE Elasticsea
 
 ## Accessing the bioCADDIE ElasticSearch Endpoint
 
-The bioCADDIE endpoint is accessible at [https://data.biocaddie.org](https://data.biocaddie.org).  For example, in your browser, you can request the record for a specific PDB ID via the following URL: [PDB ID 4IAQ](https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:4IAQ).
+The bioCADDIE endpoint is accessible at [https://data.biocaddie.org](https://data.biocaddie.org).  For example, in your browser, you can request the record for a specific PDB ID via the following URL: [PDB ID 4IAQ](https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:4IAQ) - https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:4IAQ.
 
 * [[Simple Search|SimpleSearch]]
 * [[Search within Metadata Models|ModelSearch]]
