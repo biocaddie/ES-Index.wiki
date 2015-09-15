@@ -39,7 +39,7 @@ The json representation of citation information is as follows:
 ## Searching for specific citation information
 In order to search specifically within the metadata model one needs to construct a search that targets the specific element to be searched.  
 
-* Title search: [Thermotoga maritima](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima") 
+* Title search: [Thermotoga maritima](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima") <br>
     [https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima"](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima")
-* PMID search: [pmid:11799399](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399")
+* PMID search: [pmid:11799399](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399")<br>
     [https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399"](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399")
