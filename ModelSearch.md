@@ -42,3 +42,4 @@ In order to search specifically within the metadata model one needs to construct
 * Title search: [Thermotoga maritima](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima") 
     [https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima"](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.title:"Thermotoga maritima")
 * PMID search: [pmid:11799399](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399")
+    [https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399"](https://data.biocaddie.org/biocaddie/pdb/_search?q=citation.PMID:"pmid:11799399")
