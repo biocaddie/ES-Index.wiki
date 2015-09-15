@@ -8,3 +8,4 @@ The bioCADDIE endpoint is accessible at [https://data.biocaddie.org](https://dat
 
 * [[Simple Search|SimpleSearch]]
 * [[Search within Metadata Models|ModelSearch]]
+* [[Search using ElasticSearch Plug-Ins|PlugIns]]
