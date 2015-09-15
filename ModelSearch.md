@@ -1,6 +1,6 @@
 # Search within Metadata models
 
-The bioCADDIE DDI is developing metadata models for the data and content being indexed.  These metadata models are being incorporated within the structure of the Elasticsearch documents being indexed.  The example below is from the [PDB dataset 1K0S](https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:1K0S).
+The bioCADDIE DDI is developing metadata models for the data and content being indexed.  These metadata models are being incorporated within the structure of the Elasticsearch documents being indexed.  The example below is from the [PDB dataset 1K0S](https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:1K0S) - [https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:1K0S](https://data.biocaddie.org/biocaddie/pdb/_search?q=dataItem.ID:1K0S).
 
 ## Citation Model Section
 Inspecting the JSON document returned for the search above one can identify a number of sections within the returned **_source** data:
